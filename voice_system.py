@@ -361,6 +361,6 @@ for number, (a, b) in enumerate(
 
 st.caption(
     "This demo will detect silence and creates "
-    "audio chunks. Speakers and syllable labels "
+    "audio chunks. Speakers and vowels "
     "are entered manually."
 )
