@@ -356,7 +356,7 @@ for number, (a, b) in enumerate(
     #we have yet to be able to save observations into a database
     st.text_input(
         "Vowel",
-        key=f"syllable_{number}_{a:.3f}_{b:.3f}"
+        key=f"vowel_{number}_{a:.3f}_{b:.3f}"
     )
 
 st.caption(
