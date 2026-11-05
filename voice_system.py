@@ -355,7 +355,7 @@ for number, (a, b) in enumerate(
     #text input for the syllable or observations
     #we have yet to be able to save observations into a database
     st.text_input(
-        "Syllable / Notes",
+        "Vowel",
         key=f"syllable_{number}_{a:.3f}_{b:.3f}"
     )
 
